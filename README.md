@@ -87,5 +87,7 @@ Save STL and CAD files
 Thus, the universal coupling was studied and its 3D model was designed using CAD software. The construction and working principle of the universal coupling were understood.
 
 <img width="851" height="399" alt="image" src="https://github.com/user-attachments/assets/47dbc570-50b0-45ed-8338-cc96da82c068" />
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/be47535d-92cf-4e3d-9c5c-65d9e2a2e3c8" />
+
 
 
