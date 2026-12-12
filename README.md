@@ -81,6 +81,10 @@ Save STL and CAD files
 4. Power transmission systems.
 5. Steering mechanisms.
 
+
 ## **11. RESULT**
 
 Thus, the universal coupling was studied and its 3D model was designed using CAD software. The construction and working principle of the universal coupling were understood.
+
+<img width="851" height="399" alt="image" src="https://github.com/user-attachments/assets/47dbc570-50b0-45ed-8338-cc96da82c068" />
+
